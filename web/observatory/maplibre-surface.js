@@ -22,7 +22,7 @@ function bindObservatoryAdminBoundaries(map,getTheme,getProvider){
   // Only the CARTO style needs an independent low-zoom Brazil supplement;
   // Maptoolkit's admin source already carries first-order divisions at overview zooms.
   if(getProvider()==='carto'){
-   if(!map.getSource(brazilId))map.addSource(brazilId,{type:'geojson',data:new URL('assets/geography/brazil-admin1-lines.geojson',document.baseURI).href,attribution:'<a href="https://wcsbrintel.github.io/iwt_globalobservatory/">Observatory — existing Brazil ADM1 mesh</a>'});
+   if(!map.getSource(brazilId))map.addSource(brazilId,{type:'geojson',data:new URL('assets/geography/brazil-admin1-lines.geojson',document.baseURI).href});
    if(!map.getLayer(brazilId))map.addLayer({id:brazilId,type:'line',source:brazilId,minzoom:0,maxzoom:4,layout:{'line-join':'round','line-cap':'round'},paint:{'line-color':color,'line-width':width,'line-opacity':['interpolate',['linear'],['zoom'],0,0.52,2,0.76,3.7,0.8,4,0]}},before);
    map.setPaintProperty(brazilId,'line-color',color);
   }
@@ -61,13 +61,13 @@ function createObservatoryGlobeSpace(host,map){
   const z=random()*2-1,a=random()*Math.PI*2,r=Math.sqrt(1-z*z);
   stars.push({x:r*Math.cos(a),y:r*Math.sin(a),z,brightness:.12+Math.pow(random(),2)*.68,size:.32+Math.pow(random(),5)*1.05});
  }
- let theme='dark',cached='',key='';
+ let cached='',key='';
  const draw=()=>{
-  host.style.backgroundColor=theme==='dark'?'#05070d':'#e8e8e8';
+  // The space background is identical for both globe cartographic themes.
+  host.style.backgroundColor='#05070d';
   // Keep the actual MapLibre canvas transparent outside the planet in both themes.
   map.getCanvas().style.backgroundColor='transparent';
   map.getCanvasContainer().style.backgroundColor='transparent';
-  if(theme!=='dark'){host.style.backgroundImage='none';return;}
   const w=Math.max(1,host.clientWidth),h=Math.max(1,host.clientHeight);
   if(w<2||h<2)return;
   const next=w+'x'+h;
@@ -94,7 +94,7 @@ function createObservatoryGlobeSpace(host,map){
  };
  map.on('resize',draw);
  draw();
- return {setTheme(next){theme=next;draw();}};
+ return {setTheme(){draw();}};
 }
 /* Adapt the existing dashboard view contract to MapLibre, without another case store. */
 window.Globe=function(host){
