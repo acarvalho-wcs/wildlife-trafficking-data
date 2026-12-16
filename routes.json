@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-16",
   "audited_through": "2026-10-28",
   "base_rule": "Render only movements or corridors explicitly documented in a source or explicitly attributed in the case record. Never infer an origin, destination, intermediate stop, direction, or criminal linkage from species range, nationality, geography, or contextual/historical material.",
   "rendering": {
@@ -15456,6 +15456,493 @@
       "evidence_es": "Tamil Nadu → Bengaluru (destino previsto); origen específico desconocido y viaje interrumpido en Anekal.",
       "source_label": "Country and Politics / police report",
       "source_url": "https://www.countryandpolitics.in/2026/11/29/three-arrested-with-seven-elephant-tusks-near-muthyalamaduvu-in-anekal/",
+      "geometry_is_schematic": true,
+      "route_scope": "intended_destination_only"
+    },
+    {
+      "id": "tgh-20261203-id-bakauheni-357-birds-r01",
+      "event_match": {
+        "event_id": "tgh-20261203-id-bakauheni-357-birds"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "planned_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Tanjung Bintang → Bakauheni → Tangerang (pretendido)",
+      "label_en": "Tanjung Bintang → Bakauheni → Tangerang (intended)",
+      "label_es": "Tanjung Bintang → Bakauheni → Tangerang (previsto)",
+      "segments": [
+        {
+          "from": {
+            "name": "Tanjung Bintang (expedição declarada)",
+            "country": "Indonésia",
+            "lat": -5.41727,
+            "lon": 105.42104,
+            "precision": "locality_generalized"
+          },
+          "to": {
+            "name": "Bakauheni (porto de interceptação)",
+            "country": "Indonésia",
+            "lat": -5.87014,
+            "lon": 105.75455,
+            "precision": "port_reference_generalized"
+          }
+        },
+        {
+          "from": {
+            "name": "Bakauheni (porto de interceptação)",
+            "country": "Indonésia",
+            "lat": -5.87014,
+            "lon": 105.75455,
+            "precision": "port_reference_generalized"
+          },
+          "to": {
+            "name": "Tangerang (destino pretendido)",
+            "country": "Indonésia",
+            "lat": -6.17806,
+            "lon": 106.63,
+            "precision": "city_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Motorista declarou expedição de Tanjung Bintang e destino em Tangerang; interceptação comprovada em Bakauheni antes de embarque. Último trecho não realizado.",
+      "evidence_en": "Driver reported dispatch from Tanjung Bintang and destination in Tangerang; confirmed interception in Bakauheni before boarding. Last segment was not completed.",
+      "evidence_es": "El conductor declaró expedición desde Tanjung Bintang y destino Tangerang; interceptación comprobada en Bakauheni antes de embarcar. Último tramo no consumado.",
+      "source_label": "Karantina Indonesia",
+      "source_url": "https://karantinaindonesia.go.id/berita/warga-melapor-karantina-lampung-bertindak-357-burung-berhasil-diselamatkan"
+    },
+    {
+      "id": "tgh-20261214-br-guarulhos-949-ant-nests-r01",
+      "event_match": {
+        "event_id": "tgh-20261214-br-guarulhos-949-ant-nests"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "planned_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Guarulhos → Paris → Frankfurt (itinerário pretendido",
+      "label_en": "Guarulhos → Paris → Frankfurt (intended itinerary",
+      "label_es": "Guarulhos → París → Fráncfort (itinerario previsto",
+      "segments": [
+        {
+          "from": {
+            "name": "Aeroporto de Guarulhos",
+            "country": "Brasil",
+            "lat": -23.4356,
+            "lon": -46.4731,
+            "precision": "airport_reference"
+          },
+          "to": {
+            "name": "Paris (conexão pretendida)",
+            "country": "França",
+            "lat": 48.8566,
+            "lon": 2.3522,
+            "precision": "city_generalized"
+          }
+        },
+        {
+          "from": {
+            "name": "Paris (conexão pretendida)",
+            "country": "França",
+            "lat": 48.8566,
+            "lon": 2.3522,
+            "precision": "city_generalized"
+          },
+          "to": {
+            "name": "Frankfurt (destino pretendido)",
+            "country": "Alemanha",
+            "lat": 50.1109,
+            "lon": 8.6821,
+            "precision": "city_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Guarulhos → Paris → Frankfurt (itinerário pretendido; interceptado antes do embarque; Paris/Frankfurt atribuídos ao Conexão Planeta).",
+      "evidence_en": "Guarulhos → Paris → Frankfurt (intended itinerary; intercepted before boarding; Paris/Frankfurt reported by Conexão Planeta).",
+      "evidence_es": "Guarulhos → París → Fráncfort (itinerario previsto; interceptado antes de embarcar; París/Fráncfort atribuidos a Conexão Planeta).",
+      "source_label": "conexaoplaneta.com.br",
+      "source_url": "https://conexaoplaneta.com.br/blog/policia-federal-prende-alemao-com-mais-de-900-ninhos-de-formigas-no-aeroporto-internacional-de-guarulhos/",
+      "geometry_is_schematic": true,
+      "route_scope": "intended_destination_only",
+      "secondary_source_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-prende-homem-com-mais-de-900-ninhos-de-formigas-nativas-no-aeroporto-de-guarulhos-sp"
+    },
+    {
+      "id": "tgh-20261209-hk-hkia-20-live-turtles-us-parcel-r01",
+      "event_match": {
+        "event_id": "tgh-20261209-hk-hkia-20-live-turtles-us-parcel"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Estados Unidos → Hong Kong, remessa interceptada",
+      "label_en": "United States → Hong Kong, intercepted parcel",
+      "label_es": "Estados Unidos → Hong Kong, envío interceptado",
+      "segments": [
+        {
+          "from": {
+            "name": "Estados Unidos — localidade não informada",
+            "country": "Estados Unidos",
+            "lat": 39.8283,
+            "lon": -98.5795,
+            "precision": "country_centroid_generalized"
+          },
+          "to": {
+            "name": "Aeroporto Internacional de Hong Kong",
+            "country": "Hong Kong",
+            "lat": 22.308,
+            "lon": 113.9185,
+            "precision": "airport_reference"
+          }
+        }
+      ],
+      "evidence_pt": "Estados Unidos → Hong Kong, remessa interceptada; localidade de origem não divulgada.",
+      "evidence_en": "United States → Hong Kong, intercepted parcel; exact origin locality not disclosed.",
+      "evidence_es": "Estados Unidos → Hong Kong, envío interceptado; localidad de origen no divulgada.",
+      "source_label": "www.info.gov.hk",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900828.htm",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tgh-20261213-hk-hkia-13-live-turtles-us-parcel-r01",
+      "event_match": {
+        "event_id": "tgh-20261213-hk-hkia-13-live-turtles-us-parcel"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Estados Unidos → Hong Kong, remessa interceptada",
+      "label_en": "United States → Hong Kong, intercepted parcel",
+      "label_es": "Estados Unidos → Hong Kong, envío interceptado",
+      "segments": [
+        {
+          "from": {
+            "name": "Estados Unidos — localidade não informada",
+            "country": "Estados Unidos",
+            "lat": 39.8283,
+            "lon": -98.5795,
+            "precision": "country_centroid_generalized"
+          },
+          "to": {
+            "name": "Aeroporto Internacional de Hong Kong",
+            "country": "Hong Kong",
+            "lat": 22.308,
+            "lon": 113.9185,
+            "precision": "airport_reference"
+          }
+        }
+      ],
+      "evidence_pt": "Estados Unidos → Hong Kong, remessa interceptada; localidade de origem não divulgada.",
+      "evidence_en": "United States → Hong Kong, intercepted parcel; exact origin locality not disclosed.",
+      "evidence_es": "Estados Unidos → Hong Kong, envío interceptado; localidad de origen no divulgada.",
+      "source_label": "www.info.gov.hk",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/13/P2026121300359.htm",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tgh-20261204-be-brussels-115-reptiles-r01",
+      "event_match": {
+        "event_id": "tgh-20261204-be-brussels-115-reptiles"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Joanesburgo → Bruxelas, trecho aéreo confirmado.",
+      "label_en": "Johannesburg → Brussels, documented air leg.",
+      "label_es": "Johannesburgo → Bruselas, tramo aéreo documentado.",
+      "segments": [
+        {
+          "from": {
+            "name": "Joanesburgo (procedência do voo)",
+            "country": "África do Sul",
+            "lat": -26.1337,
+            "lon": 28.2423,
+            "precision": "airport_reference_generalized"
+          },
+          "to": {
+            "name": "Aeroporto de Bruxelas",
+            "country": "Bélgica",
+            "lat": 50.9014,
+            "lon": 4.4844,
+            "precision": "airport_reference"
+          }
+        }
+      ],
+      "evidence_pt": "Joanesburgo → Bruxelas, trecho aéreo confirmado.",
+      "evidence_en": "Johannesburg → Brussels, documented air leg.",
+      "evidence_es": "Johannesburgo → Bruselas, tramo aéreo documentado.",
+      "source_label": "news.belgium.be",
+      "source_url": "https://news.belgium.be/fr/la-douane-belge-saisit-115-reptiles-proteges-brussels-airport",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tgh-20261212-id-surabaya-611-wildlife-r01",
+      "event_match": {
+        "event_id": "tgh-20261212-id-surabaya-611-wildlife"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Makassar → Surabaya, trecho marítimo documentado",
+      "label_en": "Makassar → Surabaya, documented maritime leg",
+      "label_es": "Makassar → Surabaya, tramo marítimo documentado",
+      "segments": [
+        {
+          "from": {
+            "name": "Makassar",
+            "country": "Indonésia",
+            "lat": -5.1305,
+            "lon": 119.4125,
+            "precision": "city_generalized"
+          },
+          "to": {
+            "name": "Porto Tanjung Perak",
+            "country": "Indonésia",
+            "lat": -7.2046,
+            "lon": 112.7397,
+            "precision": "port_reference"
+          }
+        }
+      ],
+      "evidence_pt": "Makassar → Surabaya, trecho marítimo documentado; destino terrestre desconhecido.",
+      "evidence_en": "Makassar → Surabaya, documented maritime leg; onward land destination unknown.",
+      "evidence_es": "Makassar → Surabaya, tramo marítimo documentado; destino terrestre desconocido.",
+      "source_label": "bbksdajawatimur.id",
+      "source_url": "https://bbksdajawatimur.id/305-satwa-ditemukan-mati-dalam-pengiriman-tanpa-dokumen-di-pelabuhan-tanjung-perak",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tgh-20261209-hk-lo-wu-2-sugar-gliders-r01",
+      "event_match": {
+        "event_id": "tgh-20261209-hk-lo-wu-2-sugar-gliders"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "China continental → Lo Wu, entrada interrompida",
+      "label_en": "Mainland China → Lo Wu, entry interrupted",
+      "label_es": "China continental → Lo Wu, entrada interrumpida",
+      "segments": [
+        {
+          "from": {
+            "name": "China continental — localidade não informada",
+            "country": "China",
+            "lat": 35,
+            "lon": 103,
+            "precision": "country_generalized"
+          },
+          "to": {
+            "name": "Lo Wu",
+            "country": "Hong Kong",
+            "lat": 22.5286,
+            "lon": 114.1134,
+            "precision": "border_post_reference"
+          }
+        }
+      ],
+      "evidence_pt": "China continental → Lo Wu, entrada interrompida; origem específica desconhecida.",
+      "evidence_en": "Mainland China → Lo Wu, entry interrupted; specific origin unknown.",
+      "evidence_es": "China continental → Lo Wu, entrada interrumpida; origen específico desconocido.",
+      "source_label": "www.customs.gov.hk",
+      "source_url": "https://www.customs.gov.hk/en/customs-announcement/press-release/index_id_5824.html",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tg-h-hist-20211015-sr-jap-r01",
+      "event_match": {
+        "event_id": "tg-h-hist-20211015-sr-jap"
+      },
+      "status": "DOCUMENTED_BROAD",
+      "route_type": "planned_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Suriname → Países Baixos (destino pretendido)",
+      "label_en": "Suriname → Netherlands (intended destination)",
+      "label_es": "Surinam → Países Bajos (destino previsto)",
+      "segments": [
+        {
+          "from": {
+            "name": "Aeroporto Johan Adolf Pengel",
+            "country": "Suriname",
+            "lat": 5.4528,
+            "lon": -55.1881,
+            "precision": "airport_reference"
+          },
+          "to": {
+            "name": "Países Baixos — cidade não informada",
+            "country": "Países Baixos",
+            "lat": 52.1326,
+            "lon": 5.2913,
+            "precision": "country_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Tentativa de saída para os Países Baixos interrompida no aeroporto de Suriname; cidade de chegada não divulgada.",
+      "evidence_en": "Attempted departure to the Netherlands intercepted at the Suriname airport; arrival city undisclosed.",
+      "evidence_es": "Intento de salida hacia Países Bajos interrumpido en el aeropuerto de Surinam; ciudad de llegada no divulgada.",
+      "source_label": "Waterkant",
+      "source_url": "https://www.waterkant.net/suriname/2021/10/18/nederlander-probeert-33-zangvogels-te-smokkelen-uit-suriname/",
+      "geometry_is_schematic": true,
+      "route_scope": "intended_country_level_destination"
+    },
+    {
+      "id": "tg-h-hist-20251130-in-kochi-r01",
+      "event_match": {
+        "event_id": "tg-h-hist-20251130-in-kochi"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Kuala Lumpur → Kochi (trecho aéreo documentado)",
+      "label_en": "Kuala Lumpur → Kochi (documented air leg)",
+      "label_es": "Kuala Lumpur → Kochi (tramo aéreo documentado)",
+      "segments": [
+        {
+          "from": {
+            "name": "Aeroporto de Kuala Lumpur",
+            "country": "Malásia",
+            "lat": 2.7456,
+            "lon": 101.71,
+            "precision": "airport_reference"
+          },
+          "to": {
+            "name": "Aeroporto Internacional de Cochin",
+            "country": "Índia",
+            "lat": 10.1536,
+            "lon": 76.4072,
+            "precision": "airport_reference"
+          }
+        }
+      ],
+      "evidence_pt": "Chegada a Kochi a partir da Tailândia via Kuala Lumpur, conforme Onmanorama; aeroporto inicial não especificado, por isso só se representa o trecho documentado.",
+      "evidence_en": "Arrival at Kochi from Thailand via Kuala Lumpur, as reported by Onmanorama; initial airport unspecified, so only the documented leg is represented.",
+      "evidence_es": "Llegada a Kochi desde Tailandia vía Kuala Lumpur según Onmanorama; aeropuerto inicial sin especificar, por ello se representa solo el tramo documentado.",
+      "source_label": "Onmanorama",
+      "source_url": "https://www.onmanorama.com/news/kerala/2025/12/04/exotic-birds-seized-cochin-airport-smuggling.amp.html",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tg-h-hist-20180124-br-to-cariri-r01",
+      "event_match": {
+        "event_id": "tg-h-hist-20180124-br-to-cariri"
+      },
+      "status": "DOCUMENTED_BROAD",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Belém → Cariri (procedência declarada)",
+      "label_en": "Belém → Cariri (declared origin)",
+      "label_es": "Belém → Cariri (procedencia declarada)",
+      "segments": [
+        {
+          "from": {
+            "name": "Belém, Pará",
+            "country": "Brasil",
+            "lat": -1.456,
+            "lon": -48.504,
+            "precision": "city_generalized"
+          },
+          "to": {
+            "name": "Cariri do Tocantins",
+            "country": "Brasil",
+            "lat": -11.8908,
+            "lon": -49.1611,
+            "precision": "municipality_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "Segundo a Gazeta do Cerrado, pessoas abordadas declararam ter recebido as aves em Belém e que seguiriam para Minas Gerais. Interceptação em Cariri; destino específico não informado e não alcançado.",
+      "evidence_en": "According to Gazeta do Cerrado, intercepted persons said they received the birds in Belém and intended to go to Minas Gerais. Interception in Cariri; specific destination not given or reached.",
+      "evidence_es": "Según Gazeta do Cerrado, los interceptados declararon haber recibido las aves en Belém y que viajarían a Minas Gerais. Interceptación en Cariri; destino específico no informado ni alcanzado.",
+      "source_label": "Gazeta do Cerrado",
+      "source_url": "https://gazetadocerrado.com.br/tocantins/passaros-sao-apreendidos-pela-prf-traficantes-sao-presos/",
+      "geometry_is_schematic": true,
+      "route_scope": "attributed_partial_movement"
+    },
+    {
+      "id": "tg-h-hist-20180526-mx-chalco-r01",
+      "event_match": {
+        "event_id": "tg-h-hist-20180526-mx-chalco"
+      },
+      "status": "DOCUMENTED_BROAD",
+      "route_type": "documented_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Acayucan → Chalco (transporte rodoviário interrompido)",
+      "label_en": "Acayucan → Chalco (interrupted road transport)",
+      "label_es": "Acayucan → Chalco (transporte vial interrumpido)",
+      "segments": [
+        {
+          "from": {
+            "name": "Acayucan, Veracruz",
+            "country": "México",
+            "lat": 17.94946,
+            "lon": -94.90898,
+            "precision": "municipality_generalized"
+          },
+          "to": {
+            "name": "Chalco, Estado de México",
+            "country": "México",
+            "lat": 19.2664,
+            "lon": -98.8994,
+            "precision": "municipality_generalized"
+          }
+        }
+      ],
+      "evidence_pt": "PROFEPA informa que o ônibus que levava os psitacídeos era procedente de Acayucan, com destino à Cidade do México, e foi interceptado em Chalco. Somente o trecho até a interceptação é representado; origem silvestre não demonstrada.",
+      "evidence_en": "PROFEPA states that the bus carrying the psittacines departed from Acayucan for Mexico City and was intercepted in Chalco. Only the leg up to interception is shown; wild origin not established.",
+      "evidence_es": "PROFEPA informa que el autobús con psitácidos procedía de Acayucan rumbo a Ciudad de México y fue interceptado en Chalco. Solo se representa el tramo hasta la interceptación; origen silvestre no demostrado.",
+      "source_label": "PROFEPA / Policía Federal",
+      "source_url": "https://www.gob.mx/profepa/prensa/profepa-y-policia-federal-aseguran-387-ejemplares-de-fauna-silvestre-y-788-orquideas-en-caseta-de-chalco",
+      "geometry_is_schematic": true,
+      "route_scope": "documented_partial_movement"
+    },
+    {
+      "id": "tgh-20261210-es-tenerife-23-wild-birds-r01",
+      "event_match": {
+        "event_id": "tgh-20261210-es-tenerife-23-wild-birds"
+      },
+      "status": "DOCUMENTED",
+      "route_type": "planned_movement",
+      "direction": "forward",
+      "line_style": "solid",
+      "label_pt": "Santa Cruz de Tenerife → Agaete (Gran Canaria), rota marítima pretendida documentada",
+      "label_en": "Santa Cruz de Tenerife → Agaete (Gran Canaria), documented intended maritime route",
+      "label_es": "Santa Cruz de Tenerife → Agaete (Gran Canaria), ruta marítima prevista documentada",
+      "segments": [
+        {
+          "from": {
+            "name": "Porto de Santa Cruz de Tenerife",
+            "country": "Espanha",
+            "lat": 28.46028,
+            "lon": -16.24639,
+            "precision": "port_reference"
+          },
+          "to": {
+            "name": "Porto de Las Nieves, Agaete (destino pretendido)",
+            "country": "Espanha",
+            "lat": 28.10151,
+            "lon": -15.70903,
+            "precision": "port_reference"
+          }
+        }
+      ],
+      "evidence_pt": "Santa Cruz de Tenerife → Agaete (Gran Canaria), rota marítima pretendida documentada; interceptação antes do embarque.",
+      "evidence_en": "Santa Cruz de Tenerife → Agaete (Gran Canaria), documented intended maritime route; intercepted before boarding.",
+      "evidence_es": "Santa Cruz de Tenerife → Agaete (Gran Canaria), ruta marítima prevista documentada; interceptada antes del embarque.",
+      "source_label": "www.europapress.es",
+      "source_url": "https://www.europapress.es/islas-canarias/noticia-interceptados-puerto-santa-cruz-tenerife-23-pajaros-iban-ser-trasladados-ilegalmente-20261210131514.html",
       "geometry_is_schematic": true,
       "route_scope": "intended_destination_only"
     }
